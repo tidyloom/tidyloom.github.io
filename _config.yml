@@ -1,3 +1,9 @@
 title: Tidyloom
 description: Docs and how-to guides for Local Time Ledger, a private coding time tracker.
 theme: jekyll-theme-architect
+url: https://tidyloom.github.io
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og.png

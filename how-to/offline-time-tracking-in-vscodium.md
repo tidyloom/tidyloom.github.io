@@ -1,5 +1,6 @@
 ---
-title: Offline time tracking in VSCodium
+title: Offline time tracking in VSCodium, step by step
+description: Set up offline time tracking in VSCodium with Local Time Ledger. Install the free extension, work as usual, and keep a private time log in a local file.
 ---
 
 # Offline time tracking in VSCodium

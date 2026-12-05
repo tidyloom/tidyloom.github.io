@@ -1,5 +1,6 @@
 ---
-title: Install Local Time Ledger
+title: Install Local Time Ledger in Cursor or VSCodium
+description: Install Local Time Ledger from Open VSX in Cursor, Windsurf or VSCodium, or from a VSIX file. The extension id is tidyloom.local-time-ledger.
 ---
 
 # Install in Cursor, Windsurf and VSCodium

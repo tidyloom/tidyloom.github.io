@@ -1,5 +1,6 @@
 ---
-title: Where your data is stored
+title: Where Local Time Ledger stores your time data
+description: Local Time Ledger stores every record in plain JSON Lines files on your machine. Open the data folder, back up the files, and read what each line contains.
 ---
 
 # Where your data is stored

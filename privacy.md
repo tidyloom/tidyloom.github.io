@@ -1,5 +1,6 @@
 ---
-title: Privacy and network use
+title: Local Time Ledger privacy and network use
+description: Local Time Ledger makes no network calls on its own. Your time data stays on your machine. The only exception is a Pro license check that you run yourself.
 ---
 
 # Privacy and network use

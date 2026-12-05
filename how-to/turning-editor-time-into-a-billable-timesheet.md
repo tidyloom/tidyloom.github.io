@@ -1,5 +1,6 @@
 ---
 title: Turn editor time into a billable timesheet
+description: Turn a week of Local Time Ledger records into a billable timesheet using the files on your machine. You do not need a Pro license for this method.
 ---
 
 # Turn editor time into a billable timesheet

@@ -1,5 +1,6 @@
 ---
-title: What Pro adds
+title: What Pro adds for timesheets and history
+description: What Local Time Ledger Pro adds: all-time history, timesheet export, clients and rates, session edits and billable tags, plus price and refund.
 ---
 
 # What Pro adds

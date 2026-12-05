@@ -1,5 +1,6 @@
 ---
-title: Idle detection
+title: How Local Time Ledger idle detection works
+description: Local Time Ledger counts time only while you are active in a focused window. Idle time is not counted. You can change the idle limit or pause tracking.
 ---
 
 # How idle detection works

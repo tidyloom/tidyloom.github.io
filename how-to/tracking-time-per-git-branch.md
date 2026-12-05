@@ -1,5 +1,6 @@
 ---
-title: Track coding time per git branch from your local ledger
+title: Track coding time per git branch in your ledger
+description: Estimate coding time per git branch from your local ledger files and git history. The method works with the free edition and stays on your machine.
 ---
 
 # Track coding time per git branch from your local ledger
